@@ -8,6 +8,6 @@
 ## Результаты практики
 
 - [Итоговый отчёт и результаты прогонов](recently-viewed/report.md)
-- [Семь ручных проверок](recently-viewed/manual.md)
+- [Результаты ручных проверок](recently-viewed/manual.md)
 - [Наблюдение при быстром просмотре прямых ссылок](recently-viewed/fast-navigation.md)
 - [Ревью API-теста и повторный прогон](recently-viewed/review.md)
