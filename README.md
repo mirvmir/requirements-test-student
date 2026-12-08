@@ -1,11 +1,13 @@
 # requirements-test-student
 
-## Практика «Недавно просмотренные»
+## Задание 1. «Недавно просмотренные» в TestBoard
 
-[Решение о выпуске и результаты прогонов](recently-viewed/report.md)
+- [Согласованные ответы и проверяемые требования](requirements.md)
+- [Тест-план с ожидаемыми результатами ручных проверок](test-plan.md)
 
-- [Требования и вопросы преподавателю](recently-viewed/requirements.md)
-- [Тест-план и критерии готовности](recently-viewed/test-plan.md)
+## Результаты практики
+
+- [Итоговый отчёт и результаты прогонов](recently-viewed/report.md)
 - [Семь ручных проверок](recently-viewed/manual.md)
 - [Наблюдение при быстром просмотре прямых ссылок](recently-viewed/fast-navigation.md)
 - [Ревью API-теста и повторный прогон](recently-viewed/review.md)
